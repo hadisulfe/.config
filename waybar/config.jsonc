@@ -30,12 +30,7 @@
         "format": "{name}"
     },
     "mpris": {
-        "format": "{status_icon}  {dynamic}",
-        "dynamic-len": 40,
-        "dynamic-order": [
-            "artist",
-            "title"
-        ],
+        "format": "{status_icon}",
         "status-icons": {
             "playing": "󰐊",
             "paused": "󰏤",
